@@ -1,0 +1,24 @@
+# Environment variables with secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+*.egg-info/
+
+# Logs
+*.log
+
+# Database files
+*.db
+*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tar/archive files
+*.tar
+*.tar.gz
